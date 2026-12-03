@@ -280,7 +280,7 @@ function maker() {
 function refs() {
   $("#refs").innerHTML = REFERENCES.map((g) =>
     `<article class="card refs"><h3>${g.group}</h3><ul>${g.items.map((r) =>
-      `<li>${r.html} <a href="${r.url}" target="_blank" rel="noopener">${r.url}</a>${r.note ? `<span class="ref-note">${r.note}</span>` : ""}</li>`).join("")}</ul></article>`).join("");
+      `<li>${r.html}${r.url ? ` <a href="${r.url}" target="_blank" rel="noopener">${r.url}</a>` : ""}${r.note ? `<span class="ref-note">${r.note}</span>` : ""}</li>`).join("")}</ul></article>`).join("");
 }
 
 // Behind the build: the project abstract

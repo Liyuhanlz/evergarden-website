@@ -54,46 +54,75 @@ const PAGES = [
 // APA 7 reference list, grouped for the References page. `html` may use <i>
 // for titles; the URL is shown and linked separately.
 const REFERENCES = [
+  { group: "Research", items: [
+    { html: "Faric, N., Potts, H. W. W., Hon, A., Smith, L., Newby, K., Steptoe, A., &amp; Fisher, A. (2019). What players of virtual reality exercise games want: Thematic analysis of web-based reviews. <i>Journal of Medical Internet Research, 21</i>(9), e13833." },
+    { html: "Greig, J. A., Colclasure, B., Rampold, S., Ruth, T., &amp; Granberry, T. (2024). Enhancing agricultural education through virtual reality: Facilitation, application, reflection, and measurement in the classroom. <i>Advancements in Agricultural Development, 5</i>(2), 64–80.", url: "https://doi.org/10.37433/aad.v5i2.353" },
+    { html: "Pang, W. Y. J., &amp; Cheng, L. (2023). Acceptance of gamified virtual reality environments by older adults. <i>Educational Gerontology, 49</i>(9), 830–841." },
+    { html: "Pulley, J., Claflin, K., &amp; Thompson, A. (2025). A review of virtual reality applications in agriculture education and recommendations for future research. <i>Journal of Agricultural Education, 66</i>(3), Article 15.", url: "https://doi.org/10.5032/jae.v66i3.3195" },
+  ] },
+  { group: "Games that inspired Evergarden", items: [
+    { html: "ConcernedApe. (2016). <i>Stardew Valley</i> [Video game]. Chucklefish." },
+    { html: "GIANTS Software. (2025). <i>Farming Simulator VR</i> [Video game]. GIANTS Software." },
+    { html: "Mojang Studios. (2011). <i>Minecraft</i> [Video game]. Mojang Studios." },
+    { html: "Schubert, N. (2021). <i>Forest Farm</i> [Video game]. Meta Quest." },
+  ] },
   { group: "Tutorials", items: [
     { html: "Unity Unlocked. (2025, April 12). <i>How to make simple day/night cycle in Unity</i> [Video]. YouTube.", url: "https://www.youtube.com/watch?v=3M1W6cT98RM" },
     { html: "Valem Tutorials. (n.d.). <i>Home</i> [YouTube channel]. YouTube. Retrieved November 10, 2026, from", url: "https://www.youtube.com/@ValemTutorials", note: "Where I started learning VR game development." },
     { html: "Valem Tutorials. (2025, November 23). <i>How to make a VR game in Unity – Part 6: Ray and poke interactor</i> [Video]. YouTube.", url: "https://www.youtube.com/watch?v=rMaYhvgyi0U" },
   ] },
-  { group: "3D models", items: [
-    { html: "JustCreate. (2023). <i>Low poly farm pack lite</i> [3D models]. Unity Asset Store. Used for the tomatoes, watering can, trees, and crates.", url: "https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100" },
-    { html: "Poly Ronin. (2025). <i>Low poly archaeological adventurer tools</i> [3D models]. Unity Asset Store. Used for the magnifying glass.", url: "https://assetstore.unity.com/packages/3d/props/tools/low-poly-archaeological-adventurer-tools-312995" },
-    { html: "Quaternius. (n.d.-a). <i>Ultimate animated animal pack</i> [3D models]. Used for the farm animals.", url: "https://quaternius.com/packs/ultimateanimatedanimals.html" },
-    { html: "Quaternius. (n.d.-b). <i>Ultimate animated character pack</i> [3D models]. Used for the NPCs.", url: "https://quaternius.com/packs/ultimatedanimatedcharacter.html" },
-    { html: "Quaternius. (n.d.-c). <i>Ultimate crops pack</i> [3D models]. Used for the tomato and corn crops.", url: "https://quaternius.com/packs/ultimatecrops.html" },
-    { html: "RetroStyle Games. (2026). <i>Low poly cow 3D model – Holstein dairy rigged animated HDRP</i> [3D model]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/characters/animals/mammals/low-poly-cow-3d-model-holstein-dairy-rigged-animated-hdrp-377614" },
-    { html: "synistersyrup. (n.d.). <i>Chicken coop</i> [3D model]. Sketchfab. Licensed under CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/).", url: "https://skfb.ly/6WLTL" },
+  { group: "3D models, art and effects", items: [
+    { html: "AssetHunts!. (2025). <i>Farming | GameDev Starter Kit [Free Edition]</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/environments/gamedev-starter-kit-farming-free-edition-243035" },
+    { html: "BOXOPHOBIC. (2026). <i>FREE Skybox Extended Shader</i> [Shader]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/vfx/shaders/free-skybox-cubemap-extended-107400" },
+    { html: "EK Studio. (2025). <i>Stylized Farm House Free</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/slug/307907" },
+    { html: "False Wisp Studios. (2017). <i>Cartoon Farm Crops</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/vegetation/plants/cartoon-farm-crops-79777" },
+    { html: "Fries and Seagull. (2025). <i>Bedroom / Interior – Low Poly assets</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/slug/295074" },
+    { html: "ithappy. (2025). <i>Animals FREE – Animated low poly 3D models</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727" },
+    { html: "JustCreate. (2023a). <i>Low Poly Farm Pack Lite</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100" },
+    { html: "JustCreate. (2023b). <i>Low-Poly Simple Nature Pack</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-simple-nature-pack-162153" },
+    { html: "Neko Legends. (2025). <i>Shared Demo Assets URP</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/tools/utilities/shared-demo-assets-urp-267428" },
+    { html: "Poly Ronin. (2025). <i>Low Poly Archaeological Adventurer Tools</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/props/tools/low-poly-archaeological-adventurer-tools-312995" },
+    { html: "Quaternius. (2019). <i>Ultimate Animated Character Pack</i> [3D models].", url: "https://quaternius.com/packs/ultimatedanimatedcharacter.html" },
+    { html: "Quaternius. (2020). <i>Ultimate Crops Pack</i> [3D models].", url: "https://quaternius.com/packs/ultimatecrops.html" },
+    { html: "Quaternius. (2021). <i>Ultimate Animated Animal Pack</i> [3D models].", url: "https://quaternius.com/packs/ultimateanimatedanimals.html" },
+    { html: "ResilientLogic. (2024). <i>Tools LowPoly Lite</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/props/tools/tools-lowpoly-lite-278877" },
+    { html: "RetroStyle Games. (2026). <i>Low Poly Cow 3D Model – Holstein Dairy Rigged Animated HDRP</i> [3D model]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/characters/animals/mammals/low-poly-cow-3d-model-holstein-dairy-rigged-animated-hdrp-377614" },
+    { html: "Sky Den Games. (2025). <i>Free Casual GUI</i> [User interface kit]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/slug/332804" },
+    { html: "synistersyrup. (2020). <i>Chicken Coop</i> [3D model]. Sketchfab. Licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).", url: "https://skfb.ly/6WLTL" },
+    { html: "Unity Technologies. (2024). <i>Particle Pack</i> [Visual effects]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/p/particle-pack-127325" },
+    { html: "UrsaAnimations. (2023). <i>Animated Goat and Sheep – 3D low poly – FREE</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/characters/animals/animated-goat-and-sheep-3d-low-poly-free-251910" },
+    { html: "Valem Tutorials. (2025, September 21). <i>How to make a VR game in Unity – Part 2: Input and hand presence</i> [Video]. YouTube.", url: "https://www.youtube.com/watch?v=9l2pEJJ3_qE", note: "Source of the Animated Hands models, downloaded from the link in the video description." },
+    { html: "VanillaArt. (2023). <i>Low-Poly Medieval Market</i> [3D models]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/slug/262473" },
+    { html: "Winged Boots Studio. (2023). <i>Stylized NPC – Peasant Nolant (DEMO)</i> [3D model]. Unity Asset Store.", url: "https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/stylized-npc-peasant-nolant-252440" },
   ] },
   { group: "Audio", items: [
-    { html: "Into the Ambience. (2023, June 2). <i>Relax on the farm – Nature relaxation video</i> [Video]. YouTube. Used for background sounds.", url: "https://www.youtube.com/watch?v=ziM6AXAlf80" },
+    { html: "Komiku. (n.d.). <i>Good fellow</i> [Song]. Chosic.", url: "https://www.chosic.com/download-audio/25477/" },
+    { html: "Mixkit. (n.d.). <i>Free sound effects</i> [Sound effects].", url: "https://mixkit.co/free-sound-effects" },
     { html: "Oh Happy Hen. (2023, June 26). <i>Volume up to hear some happy chicken sounds</i> [Video]. YouTube.", url: "https://www.youtube.com/shorts/dFZa2KZ4fG4" },
-    { html: "ProSounds. (2021, June 17). <i>Goat – Sound effect | ProSounds</i> [Video]. YouTube.", url: "https://www.youtube.com/watch?v=1r4ArWJugvY" },
+    { html: "ProSounds. (2021, June 17). <i>Goat – Sound effect</i> [Video]. YouTube.", url: "https://www.youtube.com/watch?v=1r4ArWJugvY" },
     { html: "Sounds of Nature. (2014, June 9). <i>Sheep sound</i> [Video]. YouTube.", url: "https://www.youtube.com/watch?v=x3c0JgZ59QQ" },
   ] },
   { group: "Farm facts", items: [
+    { html: "Britannica for Students. (n.d.). <i>Britannica for Students</i>. Retrieved October 30, 2026, from", url: "https://kids.britannica.com", note: "Used for: cattle, dairy industry, goat, horse, sheep." },
     { html: "Encyclopaedia Britannica. (n.d.). <i>Encyclopaedia Britannica</i>. Retrieved October 4, 2026, from", url: "https://www.britannica.com", note: "Used for: broccoli, carrot, cauliflower, chicken, corn, tomato." },
-    { html: "Encyclopaedia Britannica. (n.d.). <i>Britannica for Students</i>. Retrieved October 4, 2026, from", url: "https://kids.britannica.com", note: "Used for: cattle, dairy industry, goat, horse, sheep." },
     { html: "Tong, C., Schuh, M., &amp; MacKenzie, J. (2024). <i>Growing tomatoes in home gardens</i>. University of Minnesota Extension.", url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes" },
     { html: "University of Minnesota Extension. (n.d.). <i>Crop and field planning tools for vegetable farmers</i>. Retrieved October 4, 2026, from", url: "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/crop-and-field-planning-tools-for-vegetable-farmers" },
-    { html: "U.S. Department of Agriculture, Economic Research Service. (n.d.). <i>Dairy situation at a glance</i> [Data set].", url: "https://ers.usda.gov/sites/default/files/_laserfiche/DataFiles/48685/dairy-situation-glance.csv" },
+    { html: "U.S. Department of Agriculture, Economic Research Service. (n.d.). <i>Dairy situation at a glance</i> [Data set]. Retrieved October 30, 2026, from", url: "https://ers.usda.gov/sites/default/files/_laserfiche/DataFiles/48685/dairy-situation-glance.csv" },
   ] },
   { group: "AI tools", items: [
     { html: "Anthropic. (2026). <i>Claude</i> (Opus 5.5) [Large language model]. Used through Claude Code to vibe code this website.", url: "https://claude.ai/" },
-    { html: "OpenAI. (2026). <i>ChatGPT</i> [Large language model]. Used to generate the in-game UI icons and the website icons.", url: "https://chatgpt.com/" },
+    { html: "OpenAI. (2026). <i>ChatGPT</i> [Large language model]. Used to generate the in-game user interface icons and the website icons.", url: "https://chatgpt.com/" },
   ] },
 ];
 
+
 const STEPS = [
-  ["Till", "farm-day", "Grab the <b>hoe</b> from the tool rack and swing it to turn grass into soil."],
-  ["Plant", "seed-bag", "Choose seeds from your backpack and shake the <b>seed bag</b> over the tilled ground."],
-  ["Water", "tutorial", "Tilt the <b>watering can</b> to pour. Every watered day, your crops grow a stage."],
-  ["Harvest", "farm-dusk", "Pluck ripe <b>tomatoes and corn</b> one at a time, with a soft buzz in your hand for each."],
-  ["Trade", "merchant-shop", "Sell your harvest to the <b>merchant</b> for gold, then buy seeds for tomorrow."],
-  ["Animals", "barn-night", "Pet the <b>chickens, goats, sheep, horses and cows</b>, collect eggs, milk the cows by hand in the barn, and ring the <b>bell</b> to call everyone home."],
+  ["Till", "farm", "Grab the <b>hoe</b> from the tool rack and swing it to turn grass into soil."],
+  ["Plant", "status", "Choose seeds from your backpack and shake the <b>seed bag</b> over the tilled ground."],
+  ["Water", "plot", "Tilt the <b>watering can</b> to pour. Every watered day, your crops grow a stage."],
+  ["Harvest", "harvest", "Pluck ripe <b>tomatoes and corn</b> one at a time, with a soft buzz in your hand for each."],
+  ["Trade", "merchant", "Sell your harvest to the <b>merchant</b> for gold, then buy seeds for tomorrow."],
+  ["Animals", "petting", "Pet the <b>chickens, goats, sheep, horses and cows</b>, collect eggs, milk the cows by hand in the barn, and ring the <b>bell</b> to call everyone home."],
 ];
 
 // What each Quest 3 controller button does
@@ -164,16 +193,18 @@ const CLIPS = [
 ];
 
 const SHOTS = [
-  ["farm-day", "The farm plots at midday"],
-  ["corn-dusk", "Corn ready to pick at dusk"],
-  ["farm-dusk", "Harvest time as the sun goes down"],
-  ["sprouts", "Carrot sprouts on watered soil"],
-  ["carrot-info", "Learning about carrots"],
-  ["seed-bag", "Choosing seeds from the backpack"],
-  ["merchant-shop", "Trading at the merchant's booth"],
-  ["tutorial", "Watering the crops"],
-  ["barn-night", "The barn and farmhouse after dark"],
-  ["farmhouse-night", "The farmhouse at night"],
+  ["farm", "The farm: house, barn, crop plots and the merchant's booth"],
+  ["plot", "Watering freshly planted crops"],
+  ["harvest", "Picking a ripe tomato by hand"],
+  ["status", "Checking a broccoli's growth with the magnifying glass"],
+  ["magnifier", "Learning about a cow with the magnifying glass"],
+  ["merchant", "The merchant welcomes you to the farm"],
+  ["coop", "Chickens outside the coop"],
+  ["nest", "Eggs waiting in the nest"],
+  ["petting", "Petting a horse"],
+  ["milking", "Milking a cow in rhythm"],
+  ["bell", "Ringing the bell to call the animals in for the night"],
+  ["tutorial", "Learning the controls in the tutorial"],
 ];
 
 return { MAKER, ABSTRACT, ICONS, PAGES, REFERENCES, STEPS, HANDS, CROPS, CLIPS, SHOTS };
