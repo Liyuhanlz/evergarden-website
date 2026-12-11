@@ -129,14 +129,14 @@ const STEPS = [
 const HANDS = [
   { hand: "Left hand", keys: [
     ["Stick", "Walk around the farm"],
-    ["X", "Show crop status on each plot"],
+    ["X", "N/A(Feature postponed)"],
     ["Y", "Open your backpack"],
     ["Menu", "Pause and change the volume"],
     ["Grip", "Hold to grab, squeeze and pull to milk"],
   ] },
   { hand: "Right hand", keys: [
     ["Stick", "Turn to look around"],
-    ["A", "Pick a ripe crop, talk, collect eggs, milk a cow"],
+    ["A", "Interact with objects in the game"],
     ["B", "Next page of an info window, stand up after milking"],
     ["Trigger", "Grab from a distance, press menu buttons"],
     ["Grip", "Hold to grab tools, fruit and the bell rope, squeeze and pull to milk"],
